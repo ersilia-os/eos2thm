@@ -47,7 +47,7 @@ _10 of 768 columns are shown_
 - **DockerHub**: [https://hub.docker.com/r/ersiliaos/eos2thm](https://hub.docker.com/r/ersiliaos/eos2thm)
 - **Docker Architecture:** `AMD64`
 - **S3 Storage**: [https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos2thm.zip](https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos2thm.zip)
-- **Apptainer**: [https://models-sif.s3.eu-north-1.amazonaws.com/eos2thm_v2.sif](https://models-sif.s3.eu-north-1.amazonaws.com/eos2thm_v2.sif)
+- **Apptainer**: [https://models-sif.s3.eu-north-1.amazonaws.com/eos2thm_v1.sif](https://models-sif.s3.eu-north-1.amazonaws.com/eos2thm_v1.sif)
 
 ### Resource Consumption
 - **Model Size (Mb):** `998`
