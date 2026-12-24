@@ -1,0 +1,39 @@
+{
+  "eos_id": "eos2thm",
+  "slug": "molbert",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "pointers_only",
+  "caveat": "Trained on the GuacaMol training split only. The paper speaks of about 1.6 million compounds, but that is the whole GuacaMol set.",
+  "licence_note": "GuacaMol comes from ChEMBL 24, so CC BY-SA 3.0 is kept from the October record. The record of eos92m1 gives CC BY 4.0 for the same file, from its figshare page; this waits for the licence discussion.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "guacamol-v1-train",
+      "status": "pointer",
+      "dataset_role": "self-supervised-pretraining",
+      "dataset": "GuacaMol v1 training set (guacamol_v1_train.smiles), from ChEMBL 24",
+      "n_compounds": 1273104,
+      "label_type": "continuous",
+      "label_rule": "200 RDKit descriptors, computed from the molecule and normalised to 0-1",
+      "label_origin": "computed",
+      "reason_code": "public_dataset",
+      "reason": "Public benchmark file (62 MB), so it is linked, not copied.",
+      "dataset_url": "https://ndownloader.figshare.com/files/13612760",
+      "data_license": "CC-BY-SA-3.0",
+      "data_license_source": "https://chembl.gitbook.io/chembl-interface-documentation/about",
+      "data_license_basis": "database-terms",
+      "evidence": "The shipped hparams.yaml names guacamol_v1_train.smiles for training and guacamol_v1_valid.smiles for validation; paper (arXiv 2011.13230): training and validation splits of 80% and 5%. Lines counted in the file, md5 05ad85d8.",
+      "confidence": "high",
+      "note": "Two training tasks: masked tokens, and 200 RDKit descriptors computed from each molecule. The paper's third task, SMILES equivalence, was not used for these weights (is_same_smiles: 0 in hparams.yaml)."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
